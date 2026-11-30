@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Natal em Família 2026</title>
+<meta name="description" content="Convite de Natal da família: ceia no dia 24, almoço, piscina e churrasco no dia 25.">
+<meta property="og:title" content="Natal em Família 2026">
+<meta property="og:description" content="Ceia dia 24 às 20h e almoço dia 25 às 12h. Confirme sua família e o que vai levar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE ocasião, elegante e acolhedora: convite de família impresso em cartão verde com folha de ouro
+   IDEA o convite com encartes: fotos da família, programação, o que levar, roupa, brincadeiras, confirmação
+   PICTURE carrossel contínuo de fotos da família com um medalhão floral "Feliz Natal" à frente
+   COLOUR verde oliva escuro, marfim, verde pinheiro, ouro velho como destaque; amarelo só na paleta do dia 24
+   TYPE Pinyon Script para "Feliz Natal", Cormorant Garamond nos títulos, Jost no texto
+   LAYOUT carrossel em toda a largura, medalhão no centro; abaixo, datas e endereço em duas colunas; no celular, tudo empilhado */
+:root{color-scheme:light;--noite:#1b2414;--oliva:#3d4a26;--oliva2:#5b6532;--pinho:#1f4d36;--ouro:#b8954a;--ouro2:#d9bf7f;--ourotx:#7d5f1f;--marfim:#f4efe3;--marfim2:#ebe3d0;--tinta:#1f2618;--suave:#565d4a;--linha:#d6cbb0;--agua:#3f9fb0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--marfim);color:var(--tinta);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3,h4{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(34px,4.4vw,50px)}
+h3{font-size:27px}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,5vw,76px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1180px;margin:0 auto}
+.dark{background:var(--noite);color:var(--marfim)}
+.pine{background:var(--pinho);color:var(--marfim)}
+.sand{background:var(--marfim2)}
+.lead{font-size:17px;color:var(--suave);max-width:62ch;margin-top:10px}
+.dark .lead,.pine .lead{color:#d2d6c2}
+.note{font-size:13px;color:#a9ae96}
+.card{background:#fffdf7;border:1px solid var(--linha);border-radius:18px;padding:clamp(18px,2.4vw,28px)}
+.pine .card,.dark .card{background:rgba(255,255,255,.05);border-color:rgba(217,191,127,.3);color:var(--marfim)}
+.tag{font-size:14px;color:var(--ourotx);font-weight:500}
+.pine .tag,.dark .tag{color:var(--ouro2)}
+.two{display:grid;gap:24px;margin-top:28px}
+@media(min-width:780px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;border:1px solid var(--ouro);background:var(--ouro);color:#1b1a10;font:500 16px Jost,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--ouro2)}
+.btn.ghost{background:transparent;color:var(--ouro2)}
+.btn.ghost:hover{background:rgba(217,191,127,.12)}
+.btn.line{background:transparent;color:var(--ourotx);border-color:#c8bc9c}
+.btn.line:hover{background:var(--marfim2)}
+.btn.small{min-height:36px;padding:0 14px;font-size:14px}
+.btn[disabled]{opacity:.5;cursor:default}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+/* hero */
+.hero{background:radial-gradient(130% 80% at 50% 30%,#2a3820 0%,var(--noite) 70%);color:var(--marfim);padding-top:env(safe-area-inset-top,0px)}
+.stage{position:relative;padding-block:clamp(48px,7vw,84px) clamp(28px,4vw,48px);overflow:hidden}
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.track{display:flex;width:max-content;animation:mq 70s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+.pf{flex:none;width:clamp(170px,19vw,240px);margin-right:20px;background:#fffdf7;padding:9px 9px 12px;border-radius:5px;box-shadow:0 14px 26px -16px #000;color:var(--tinta)}
+.pf:nth-child(odd){transform:rotate(-2deg)}
+.pf:nth-child(even){transform:rotate(1.8deg) translateY(14px)}
+.pf .im{aspect-ratio:4/5;border-radius:3px;overflow:hidden;background:#d7cba9}
+.pf img{width:100%;height:100%;object-fit:cover;display:block}
+.pf p{font:italic 500 18px "Cormorant Garamond",serif;text-align:center;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.medal{position:absolute;left:50%;top:50%;transform:translate(-50%,-46%);width:min(540px,88vw);text-align:center;background:var(--noite);border:1px solid var(--ouro);outline:1px solid rgba(217,191,127,.45);outline-offset:6px;border-radius:30px;padding:clamp(34px,5vw,52px) 20px clamp(18px,2.4vw,26px);box-shadow:0 30px 60px -20px #000}
+.medal .flores{position:absolute;left:50%;top:0;width:min(600px,100%);transform:translate(-50%,-58%);pointer-events:none}
+.medal .flores svg{width:100%;height:auto;display:block}
+.medal h1{font-family:"Pinyon Script",cursive;font-weight:400;font-size:clamp(60px,9.5vw,112px);line-height:1;color:var(--ouro2);letter-spacing:0}
+.medal p{font:500 clamp(19px,2.4vw,24px) "Cormorant Garamond",serif;color:var(--marfim);margin-top:4px}
+.photonote{text-align:center;margin-top:22px}
+.info{display:grid;gap:22px;padding-bottom:clamp(40px,5vw,64px)}
+@media(min-width:860px){.info{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:stretch}}
+.dates{display:grid;gap:12px}
+@media(min-width:560px){.dates{grid-template-columns:1fr 1fr}}
+.dt{border:1px solid rgba(217,191,127,.4);border-radius:18px;padding:18px 20px}
+.dt b{display:block;font:600 44px/1 "Cormorant Garamond",serif;color:var(--ouro2)}
+.dt span{display:block;font-weight:500;margin-top:6px}
+.dt small{display:block;color:#c3c8b0;font-size:15px;margin-top:2px}
+.where{border:1px solid rgba(217,191,127,.4);border-radius:18px;padding:18px 20px;display:grid;gap:14px;align-content:space-between}
+.where address{font-style:normal;font-size:17px}
+.count{display:flex;align-items:baseline;gap:10px}
+.count b{font:600 58px/1 "Cormorant Garamond",serif;color:var(--ouro2)}
+.rule{grid-column:1/-1;font-size:17px;border-top:1px solid rgba(217,191,127,.3);padding-top:18px}
+/* nav */
+.nav{position:sticky;top:0;z-index:5;background:var(--noite);border-bottom:1px solid rgba(217,191,127,.25);padding-top:env(safe-area-inset-top,0px)}
+.nav div{display:flex;gap:2px;overflow-x:auto;padding:8px max(5vw,16px);scrollbar-width:none;max-width:1240px;margin:0 auto}
+.nav a{flex:none;color:var(--ouro2);text-decoration:none;font-size:15px;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.nav a:hover{background:rgba(217,191,127,.12)}
+/* programação */
+.sched{list-style:none;margin:18px 0 0;padding:0}
+.sched li{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:14px;padding:13px 0;border-top:1px solid rgba(217,191,127,.25)}
+.sched time{font:600 30px/1 "Cormorant Garamond",serif;color:var(--ouro2);white-space:nowrap}
+.sched b{font-weight:500}
+.sched span{display:block;color:#cfd3bf;font-size:15px}
+/* balancete */
+.common{display:flex;gap:16px;align-items:center;margin-top:24px;background:var(--pinho);color:var(--marfim);border-radius:18px;padding:18px 22px}
+.common svg{flex:none;width:54px;height:54px}
+.common b{color:var(--ouro2);font-weight:500}
+.bal{display:grid;gap:14px;margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.bal .card{display:grid;gap:10px;align-content:start}
+.bal .card.all{background:var(--noite);color:var(--marfim);border-color:var(--ouro)}
+.bal .card.all .tag{color:var(--ouro2)}
+.bal ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.bal li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start;font-size:15px}
+.bal li svg{width:30px;height:30px}
+.bal .money{font:600 34px/1 "Cormorant Garamond",serif;color:var(--ourotx)}
+.bal .all .money{color:var(--ouro2)}
+.bal .per{font-size:14px;color:var(--suave)}
+.bal .all .per{color:#c3c8b0}
+/* paleta */
+.sws{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:18px}
+.sw{border:0;background:none;padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit;align-self:start;display:block}
+.sw i{display:block;aspect-ratio:3/4;border-radius:12px;border:1px solid rgba(0,0,0,.08);box-shadow:inset 0 -18px 24px -18px rgba(0,0,0,.25)}
+.sw b{display:block;font-size:13px;font-weight:500;margin-top:6px;line-height:1.25}
+.sw small{font-size:13px;color:var(--suave)}
+.vo{display:flex;gap:10px;align-items:center;margin-top:16px;background:#fbf1c9;border-radius:12px;padding:10px 14px;font-size:15px}
+.vo i{flex:none;width:18px;height:18px;border-radius:50%;background:#efcf5a}
+.tips{margin:14px 0 0;padding-left:18px;color:var(--suave)}
+.tips li{margin-top:4px}
+.pool{background:linear-gradient(180deg,#fff7df 0%,#fdf0c8 100%);border-color:#ecd9a0;overflow:hidden;padding:0;display:grid}
+.pool .art{height:170px;position:relative}
+.pool .art svg{position:absolute;inset:0;width:100%;height:100%}
+.pool .tx{padding:4px clamp(18px,2.4vw,28px) clamp(18px,2.4vw,28px)}
+.kit{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.kit span{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #ecd9a0;border-radius:999px;padding:6px 12px;font-size:15px}
+.kit svg{width:22px;height:22px}
+/* brincadeiras */
+.game{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:start}
+.game svg{width:96px;height:96px}
+.game ol{margin:12px 0 0;padding-left:20px;color:#d2d6c2}
+.game ol li{margin-top:6px}
+.game .when{font-size:15px;color:var(--ouro2);margin-top:2px}
+@media(max-width:520px){.game{grid-template-columns:1fr}.game svg{width:72px;height:72px}}
+/* confirmação */
+.rs{display:grid;gap:26px;margin-top:28px;align-items:start}
+@media(min-width:940px){.rs{grid-template-columns:minmax(0,420px) minmax(0,1fr)}}
+form .f{display:grid;gap:6px;margin-top:14px}
+label,.lb{font-size:15px;font-weight:500}
+input[type=text],input[type=number],textarea{width:100%;font:16px Jost,sans-serif;padding:11px 12px;border:1px solid #c8bc9c;border-radius:10px;background:#fff;color:var(--tinta)}
+textarea{min-height:70px;resize:vertical}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ev{display:grid;gap:8px}
+.ev label{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;font-weight:400;border:1px solid #ddd2b6;border-radius:12px;padding:10px 12px;background:#fff;cursor:pointer}
+.ev input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--pinho)}
+.ev small{display:block;color:var(--suave);font-size:14px}
+.churr{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:10px;align-items:center;margin:2px 0 0 32px}
+.sum{margin-top:18px;background:var(--marfim2);border-radius:14px;padding:14px 16px}
+.sum h4{font-size:22px}
+.sum ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px;font-size:15px}
+.sum .tot{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--linha);margin-top:10px;padding-top:8px;font-weight:600}
+.sum .tot b{white-space:nowrap}
+.msg{font-size:14px;margin-top:10px;min-height:1.2em;color:var(--ourotx)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.4em,1fr));gap:10px}
+.tiles div:last-child{grid-column:span 1}
+.tiles div{background:var(--pinho);color:var(--marfim);border-radius:14px;padding:12px 14px}
+.tiles b{display:block;font:600 40px/1 "Cormorant Garamond",serif;color:var(--ouro2);white-space:nowrap}
+.tiles span{font-size:14px}
+.mesa{display:grid;gap:14px;margin-top:10px}
+@media(min-width:560px){.mesa{grid-template-columns:1fr 1fr}}
+.mesa ul{list-style:none;padding:0;margin:6px 0 0}
+.mesa li{padding:7px 0;border-top:1px solid var(--linha);font-size:15px}
+.mesa li small{color:var(--suave)}
+.fams{display:grid;gap:12px;margin-top:16px}
+@media(min-width:640px){.fams{grid-template-columns:1fr 1fr}}
+.fam h4{font-size:23px}
+.fam .who{font-size:14px;color:var(--suave)}
+.fam dl{margin:10px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;font-size:15px}
+.fam dt{color:var(--ourotx)}
+.fam dd{margin:0;overflow-wrap:anywhere}
+.chip{display:inline-block;font-size:13px;padding:2px 9px;border-radius:99px;background:var(--marfim2);margin:0 4px 4px 0}
+.ex{background:#fbf1c9}
+.empty{border:1px dashed #c8bc9c;border-radius:16px;padding:22px;color:var(--suave);text-align:center;grid-column:1/-1}
+.preview{background:#fbf1c9;border:1px solid #ecd9a0;border-radius:12px;padding:10px 14px;font-size:15px;margin-top:16px}
+footer{text-align:center}
+footer .sig{font:italic 500 24px "Cormorant Garamond",serif;color:var(--ouro2)}
+@media(max-width:600px){.sws{grid-template-columns:repeat(3,minmax(0,1fr))}.stage{padding-top:28px}.medal{position:relative;left:auto;top:auto;transform:none;margin:-64px auto 0;width:calc(100% - 32px);padding-top:46px}.medal .flores{width:110%}}
+@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="stage">
+    <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+    <div class="medal">
+      <div class="flores" id="flores"></div>
+      <h1>Feliz Natal</h1>
+      <p>Você e sua família estão convidados</p>
+    </div>
+  </div>
+  <p class="note photonote" id="photoNote">Fotos ilustrativas: as da família entram no lugar.</p>
+  <div class="band" style="padding-top:28px;padding-bottom:0">
+    <div class="in info">
+      <div class="dates">
+        <div class="dt"><b>24/12</b><span>Quinta, ceia às 20h</span><small>Traje verde e dourado. Virada com amigo chocolate.</small></div>
+        <div class="dt"><b>25/12</b><span>Sexta, almoço às 12h</span><small>No salão, com piscina. Amigo da onça à tarde e churrasco à noite.</small></div>
+      </div>
+      <div class="where">
+        <address><strong>Av. Genaro de Carvalho, 1600, apto 101</strong><br>Recreio dos Bandeirantes, Rio de Janeiro<br><small style="color:#c3c8b0">No dia 25, no salão do prédio.</small></address>
+        <div class="row" style="justify-content:space-between">
+          <a class="btn ghost small" href="https://www.google.com/maps/search/?api=1&query=Avenida%20Genaro%20de%20Carvalho%2C%201600%2C%20Recreio%20dos%20Bandeirantes%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener">Abrir no mapa</a>
+          <div class="count"><b id="dias">–</b><span id="diasTx">dias para a ceia</span></div>
+        </div>
+      </div>
+      <div class="rule row" style="justify-content:space-between">
+        <p>Toda família leva no mínimo <strong>um prato doce, um prato salgado</strong> e a própria bebida.</p>
+        <a class="btn" href="#confirmar">Confirmar presença</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Seções"><div>
+  <a href="#programacao">Programação</a><a href="#levar">O que levar</a><a href="#roupa">Roupa</a><a href="#brincadeiras">Brincadeiras</a><a href="#confirmar">Confirmação e pratos</a>
+</div></nav>
+
+<section class="band pine" id="programacao"><div class="in">
+  <h2>Como vão ser os dois dias</h2>
+  <p class="lead">A ceia às 20h e o almoço às 12h estão confirmados; os outros horários são uma previsão.</p>
+  <div class="two">
+    <article class="card"><p class="tag">Quinta, 24 de dezembro</p><h3>Ceia de Natal</h3><ol class="sched" id="s24"></ol></article>
+    <article class="card"><p class="tag">Sexta, 25 de dezembro, no salão</p><h3>Almoço, piscina e churrasco</h3><ol class="sched" id="s25"></ol></article>
+  </div>
+</div></section>
+
+<section class="band" id="levar"><div class="in">
+  <h2>O que cada um leva</h2>
+  <p class="lead">Para ninguém se assustar: veja o que levar de acordo com o que você vai. No formulário a conta da sua família aparece pronta.</p>
+  <div class="common">
+    <svg viewBox="0 0 54 54" aria-hidden="true"><ellipse cx="27" cy="40" rx="24" ry="6" fill="#b8954a"/><path d="M6 38C6 24 15 16 27 16S48 24 48 38Z" fill="#d9bf7f"/><circle cx="27" cy="13" r="4" fill="#d9bf7f"/></svg>
+    <p><b>Toda família, em qualquer dia:</b> no mínimo um prato doce, um prato salgado e a própria bebida.</p>
+  </div>
+  <div class="bal" id="bal"></div>
+</div></section>
+
+<section class="band sand" id="roupa"><div class="in">
+  <h2>O que vestir</h2>
+  <p class="lead">No dia 24 todo mundo nos tons do Natal deste ano. No dia 25 não tem paleta: é dia de piscina.</p>
+  <div class="two">
+    <article class="card"><p class="tag">Quinta, 24 de dezembro</p><h3>Ceia: verde, dourado e amarelo</h3>
+      <p style="color:var(--suave);margin-top:6px">Elegante e chique. Pode ser a roupa inteira na paleta ou só um detalhe: gravata, vestido, sapato, brinco ou cinto. Toque numa cor para copiar o código.</p>
+      <div class="sws" id="sw24"></div>
+      <p class="vo"><i></i>O amarelo entrou na paleta por causa da vó, que vai de amarelo.</p>
+      <ul class="tips"><li>Dourado em tom envelhecido, não brilhante.</li><li>Branco, marfim e bege servem de base.</li><li>Evite vermelho forte, para as fotos ficarem na paleta.</li></ul>
+    </article>
+    <article class="card pool"><div class="art" id="poolArt"></div>
+      <div class="tx"><p class="tag">Sexta, 25 de dezembro</p><h3>Dia de piscina</h3>
+      <p style="color:var(--suave);margin-top:6px">O almoço é lá embaixo, no salão com piscina, e deve fazer calor. Vá de roupa leve e leve roupa de banho para aproveitar.</p>
+      <div class="kit" id="kit"></div></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band dark" id="brincadeiras"><div class="in">
+  <h2>As brincadeiras</h2>
+  <p class="lead">Uma em cada dia, do nosso jeitinho.</p>
+  <div class="two">
+    <article class="card game">
+      <svg viewBox="0 0 96 96" aria-hidden="true"><rect x="16" y="20" width="64" height="62" rx="5" fill="#5a3a22"/><g fill="#6e4a2d"><rect x="22" y="26" width="24" height="16" rx="2"/><rect x="50" y="26" width="24" height="16" rx="2"/><rect x="22" y="46" width="24" height="16" rx="2"/><rect x="50" y="46" width="24" height="16" rx="2"/></g><path d="M10 56H86V86H10Z" fill="#b8954a"/><path d="M10 56H86V62H10Z" fill="#d9bf7f"/><text x="48" y="79" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="17" font-weight="600" fill="#1b2414">R$ 5</text></svg>
+      <div><p class="tag">Virada do dia 24 para o 25</p><h3>Amigo chocolate</h3>
+        <ol><li>Cada pessoa leva uma barra de chocolate.</li><li>Cada pessoa também participa com R$ 5, em Pix ou dinheiro.</li><li>No final, quem ficar por último leva todo o dinheiro arrecadado.</li></ol></div>
+    </article>
+    <article class="card game">
+      <svg viewBox="0 0 96 96" aria-hidden="true"><rect x="14" y="40" width="68" height="46" rx="4" fill="#3d4a26"/><rect x="10" y="30" width="76" height="14" rx="3" fill="#1f4d36"/><rect x="43" y="30" width="10" height="56" fill="#b8954a"/><path d="M48 30C38 14 22 20 32 30ZM48 30C58 14 74 20 64 30Z" fill="#d9bf7f"/><path d="M70 12l3 6 6 1-4.5 4.3 1 6.2-5.5-3-5.5 3 1-6.2L61 19l6-1Z" fill="#d9bf7f"/></svg>
+      <div><p class="tag">Sexta, 25, à tarde</p><h3>Amigo da onça</h3>
+        <ol><li>Todo mundo participa, cada pessoa com um presente de até R$ 50.</li><li>De preferência unissex, já que você não sabe quem vai pegar. Mas coisa de menina ou de menino também vale: como dá para roubar, todo mundo vai querer.</li><li>Não tem sorteio antes: a ordem é sorteada na hora.</li><li>Vale pegar o presente do outro, e o último a tirar pode roubar o presente que quiser.</li></ol></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band sand" id="confirmar"><div class="in">
+  <h2>Confirmação e pratos</h2>
+  <p class="lead">Cada família preenche uma vez e pode editar depois, no mesmo celular. A lista é a mesma para todo mundo, assim ninguém repete prato.</p>
+  <p class="preview" id="prev" hidden>Prévia: a lista ainda não está ligada ao banco de dados. As famílias abaixo são exemplos para você ver como fica.</p>
+  <div class="rs">
+    <form class="card" id="form" novalidate>
+      <h3 id="fTitle">Confirmar minha família</h3>
+      <div class="f"><label for="nome">Família ou responsável</label><input type="text" id="nome" maxlength="60" placeholder="Ex.: Família Oliveira" autocomplete="off"></div>
+      <div class="pair">
+        <div class="f"><label for="adultos">Adultos</label><input type="number" id="adultos" min="0" max="40" value="2" inputmode="numeric"></div>
+        <div class="f"><label for="criancas">Crianças</label><input type="number" id="criancas" min="0" max="40" value="0" inputmode="numeric"></div>
+      </div>
+      <div class="f"><span class="lb">Vamos em</span>
+        <div class="ev">
+          <label><input type="checkbox" id="d24" checked><span>Ceia, dia 24, às 20h<small>Com amigo chocolate na virada</small></span></label>
+          <label><input type="checkbox" id="d25a" checked><span>Almoço, dia 25, às 12h<small>No salão, com piscina e amigo da onça</small></span></label>
+          <label><input type="checkbox" id="d25c"><span>Churrasco, dia 25, à noite<small>R$ 30 por pessoa, no Pix</small></span></label>
+          <div class="churr" id="churrBox" hidden><label for="cp" style="border:0;padding:0;background:none;display:block;font-weight:500">Quantas pessoas no churrasco?</label><input type="number" id="cp" min="0" max="40" value="2" inputmode="numeric"></div>
+        </div>
+      </div>
+      <div class="f"><label for="salgado">Prato salgado</label><input type="text" id="salgado" maxlength="80" placeholder="Ex.: Salpicão"></div>
+      <div class="f"><label for="doce">Prato doce</label><input type="text" id="doce" maxlength="80" placeholder="Ex.: Pavê de chocolate"></div>
+      <div class="f"><label for="bebida">Bebida da família</label><input type="text" id="bebida" maxlength="80" placeholder="Ex.: Espumante e refrigerante"></div>
+      <div class="f"><label for="obs">Observações</label><textarea id="obs" maxlength="240" placeholder="Restrições alimentares, horário de chegada…"></textarea></div>
+      <div class="sum" id="sum"></div>
+      <div class="row" style="margin-top:16px"><button class="btn" id="salvar" type="submit">Confirmar</button><button class="btn line" id="novo" type="button" hidden>Preencher outra família</button></div>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+    <div>
+      <div class="tiles" id="tiles"></div>
+      <div class="card" style="margin-top:14px"><h3>O que já vai para a mesa</h3>
+        <div class="mesa"><div><b>Salgados</b><ul id="mSal"></ul></div><div><b>Doces</b><ul id="mDoc"></ul></div></div></div>
+      <div class="fams" id="fams"></div>
+      <p class="msg" id="loadMsg"></p>
+    </div>
+  </div>
+</div></section>
+
+<footer class="band dark">
+  <p class="sig">Com carinho, até o Natal.</p>
+  <p class="note" style="margin-top:8px" id="pixNote"></p>
+</footer>
+
+<script>
+{
+/* ===== CONFIGURAÇÃO ===== */
+const CFG={url:'',key:''};           // Supabase: URL do projeto e chave pública (anon)
+const PIX='';                         // chave Pix do churrasco e do amigo chocolate
+const FOTOS=[];                       // ex.: {src:'fotos/vo-e-vo.jpg', legenda:'Vó e vô'}
+const VALOR_CHURRASCO=30,VALOR_CHOCOLATE=5,PRESENTE_MAX=50;
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pl=(n,a,b)=>n+' '+(n===1?a:b);
+const brl=n=>'R$ '+n.toLocaleString('pt-BR');
+const num=v=>Math.max(0,Math.min(40,parseInt(v,10)||0));
+
+/* ===== carrossel de fotos ===== */
+function fakePhoto(i){
+  let s=i*977+13;const r=()=>(s=s*16807%2147483647)/2147483647;
+  const bgs=[['#c9a659','#5b6532'],['#e6d3a3','#1f4d36'],['#d9bf7f','#3d4a26'],['#efcf5a','#5b6532'],['#a3a86b','#1b2414'],['#e6d3a3','#7d5f1f']];
+  const [a,b]=bgs[i%bgs.length];let bo='';
+  for(let k=0;k<14;k++)bo+=`<circle cx="${(r()*400).toFixed(0)}" cy="${(r()*260).toFixed(0)}" r="${(8+r()*26).toFixed(0)}" fill="#fff6d8" opacity="${(.12+r()*.3).toFixed(2)}"/>`;
+  const n=2+Math.floor(r()*4),w=400/(n+1);let fig='';
+  for(let k=0;k<n;k++){const x=w*(k+1)+(r()-.5)*20,h=.55+r()*.45,top=500-300*h,hr=22+8*h;
+    fig+=`<circle cx="${x.toFixed(0)}" cy="${(top-hr*1.1).toFixed(0)}" r="${hr.toFixed(0)}" fill="#1b2414" opacity=".55"/><path d="M${(x-hr*1.6).toFixed(0)} 500V${(top+hr).toFixed(0)}Q${(x-hr*1.6).toFixed(0)} ${top.toFixed(0)} ${x.toFixed(0)} ${top.toFixed(0)}Q${(x+hr*1.6).toFixed(0)} ${top.toFixed(0)} ${(x+hr*1.6).toFixed(0)} ${(top+hr).toFixed(0)}V500Z" fill="#1b2414" opacity=".55"/>`}
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="500" fill="url(#g)"/>${bo}${fig}</svg>`;
+  return 'data:image/svg+xml,'+encodeURIComponent(svg);
+}
+const NOMES=['Vó e vô','Tios','Primos','Os pequenos','Família 1','Família 2','Família 3','Família 4'];
+const lista=FOTOS.length?FOTOS:NOMES.map((n,i)=>({src:fakePhoto(i),legenda:n}));
+if(FOTOS.length)$('photoNote').hidden=true;
+const frames=lista.map(f=>`<figure class="pf" style="margin:0 20px 0 0"><div class="im"><img src="${esc(f.src)}" alt="" loading="lazy"></div><p>${esc(f.legenda)}</p></figure>`).join('');
+$('track').innerHTML=frames+frames;
+
+/* ===== flores do medalhão ===== */
+(function(){
+  let s=5;const r=()=>(s=s*16807%2147483647)/2147483647;
+  const W=600,H=170,cx=300;let leaves='',fl='';
+  const leaf=(x,y,rot,L,c)=>`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(1)})"><path d="M0 0C${L*.35} ${-L*.3} ${L*.75} ${-L*.24} ${L} 0C${L*.75} ${L*.24} ${L*.35} ${L*.3} 0 0Z" fill="${c}"/></g>`;
+  const greens=['#5b6532','#6f7a3c','#3d4a26','#2e5e3f','#8a9152'];
+  const pt=t=>{const a=Math.PI*(1-t);return [cx+Math.cos(a)*250,150-Math.sin(a)*70]};
+  for(let i=0;i<70;i++){const t=r(),[x,y]=pt(t);const out=(t-.5)*120;leaves+=leaf(x+(r()-.5)*24,y+(r()-.5)*22,out+(r()<.5?-1:1)*(40+r()*60)-90,22+r()*20,greens[Math.floor(r()*greens.length)])}
+  const flower=(x,y,R,pet,cen)=>{let p='';for(let k=0;k<5;k++)p+=`<ellipse cx="0" cy="${-R*.55}" rx="${R*.42}" ry="${R*.6}" fill="${pet}" transform="rotate(${k*72})"/>`;return `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(r()*72).toFixed(0)})">${p}<circle r="${R*.28}" fill="${cen}"/></g>`};
+  [[.5,30],[.36,24],[.64,24],[.22,19],[.78,19],[.1,14],[.9,14]].forEach(([t,R])=>{const [x,y]=pt(t);fl+=flower(x,y,R,'#f4efe3','#b8954a');});
+  [[.43,9],[.57,9],[.29,8],[.71,8],[.16,7],[.84,7],[.5,8]].forEach(([t,R],k)=>{const [x,y]=pt(t);fl+=flower(x+(k===6?0:0),y-(k===6?40:16),R,k%2?'#efcf5a':'#d9bf7f','#7d5f1f')});
+  let ber='';for(let i=0;i<26;i++){const [x,y]=pt(r());ber+=`<circle cx="${(x+(r()-.5)*40).toFixed(0)}" cy="${(y+(r()-.5)*34).toFixed(0)}" r="${(2+r()*2).toFixed(1)}" fill="#d9bf7f"/>`}
+  $('flores').innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${leaves}${ber}${fl}</svg>`;
+})();
+
+/* ===== contagem ===== */
+(function(){const d=Math.ceil((new Date(2026,11,24,20,0)-new Date())/864e5);
+  if(d>1)$('dias').textContent=d;else if(d===1){$('dias').textContent='1';$('diasTx').textContent='dia para a ceia'}else{$('dias').textContent='';$('diasTx').textContent='Feliz Natal!'}})();
+
+/* ===== programação ===== */
+const S24=[['20h','Chegada e ceia','Mesa posta com os pratos de cada família'],['22h','Foto oficial da família','Todo mundo na paleta, em frente à árvore'],['0h','Virada de Natal','Brinde, abraços e amigo chocolate']];
+const S25=[['12h','Almoço no salão','Com o que sobrou da ceia, que vai ser muito'],['14h','Piscina','Tarde livre, de roupa de banho'],['16h','Amigo da onça','Presentes de até R$ 50, roubo liberado'],['19h','Churrasco','R$ 30 por pessoa, no Pix']];
+const sc=a=>a.map(([t,b,s])=>`<li><time>${t}</time><div><b>${b}</b><span>${s}</span></div></li>`).join('');
+$('s24').innerHTML=sc(S24);$('s25').innerHTML=sc(S25);
+
+/* ===== ícones ===== */
+const I={
+ prato:'<svg viewBox="0 0 30 30"><ellipse cx="15" cy="20" rx="13" ry="5" fill="#b8954a"/><ellipse cx="15" cy="18" rx="9" ry="3.4" fill="#f4efe3"/></svg>',
+ choc:'<svg viewBox="0 0 30 30"><rect x="6" y="4" width="18" height="23" rx="2" fill="#5a3a22"/><path d="M6 14H24V27H6Z" fill="#b8954a"/><path d="M9 7H14V11H9ZM16 7H21V11H16Z" fill="#6e4a2d"/></svg>',
+ din:'<svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="12" fill="#d9bf7f"/><circle cx="15" cy="15" r="9" fill="none" stroke="#b8954a" stroke-width="1.5"/><text x="15" y="19.5" text-anchor="middle" font-size="12" font-weight="700" font-family="Jost,sans-serif" fill="#7d5f1f">$</text></svg>',
+ pres:'<svg viewBox="0 0 30 30"><rect x="5" y="12" width="20" height="15" rx="2" fill="#3d4a26"/><rect x="3" y="9" width="24" height="5" rx="1" fill="#1f4d36"/><rect x="13.5" y="9" width="3" height="18" fill="#b8954a"/><path d="M15 9C11 3 6 6 9 9ZM15 9C19 3 24 6 21 9Z" fill="#d9bf7f"/></svg>',
+ maio:'<svg viewBox="0 0 30 30"><path d="M8 4L12 4Q15 10 18 4L22 4L22 12Q24 20 22 26L8 26Q6 20 8 12Z" fill="#3f9fb0"/><path d="M8 18Q15 22 22 18" stroke="#fff" stroke-width="1.5" fill="none"/></svg>',
+ fogo:'<svg viewBox="0 0 30 30"><rect x="4" y="18" width="22" height="4" rx="2" fill="#3d4a26"/><path d="M15 4C19 9 22 12 20 16H10C8 12 11 9 15 4Z" fill="#d98b2b"/><path d="M15 9C17 12 18 14 17 16H13C12 14 13 12 15 9Z" fill="#efcf5a"/><path d="M8 22L5 28M22 22L25 28" stroke="#3d4a26" stroke-width="2"/></svg>',
+ toalha:'<svg viewBox="0 0 30 30"><rect x="6" y="5" width="18" height="21" rx="3" fill="#efcf5a"/><path d="M6 10H24M6 21H24" stroke="#fff" stroke-width="2"/></svg>',
+ sol:'<svg viewBox="0 0 30 30"><rect x="10" y="6" width="10" height="20" rx="3" fill="#f4efe3" stroke="#d98b2b" stroke-width="1.5"/><rect x="12" y="3" width="6" height="4" rx="1" fill="#d98b2b"/><circle cx="15" cy="17" r="3" fill="#efcf5a"/></svg>',
+ chinelo:'<svg viewBox="0 0 30 30"><ellipse cx="11" cy="16" rx="5" ry="10" fill="#3f9fb0"/><ellipse cx="20" cy="15" rx="5" ry="10" fill="#1f4d36"/><path d="M8 10L11 13L14 10M17 9L20 12L23 9" stroke="#fff" stroke-width="1.6" fill="none"/></svg>',
+ roupa:'<svg viewBox="0 0 30 30"><path d="M10 4L5 8L7 13L10 11V26H20V11L23 13L25 8L20 4Q15 8 10 4Z" fill="#f4efe3" stroke="#b8954a" stroke-width="1.2"/></svg>'
+};
+
+/* ===== balancete ===== */
+const BAL=[
+ {t:'Ceia, dia 24',h:'Se você vai à ceia',it:[[I.prato,'Os pratos e a bebida da família'],[I.choc,'Uma barra de chocolate por pessoa'],[I.din,'R$ 5 por pessoa para o amigo chocolate']],m:VALOR_CHOCOLATE,per:'por pessoa'},
+ {t:'Almoço, dia 25',h:'Se você vai ao almoço',it:[[I.pres,'Um presente de até R$ 50 por pessoa'],[I.maio,'Roupa de banho e roupa leve'],[I.prato,'A comida é o que sobrou da ceia']],m:0,per:'sem custo extra'},
+ {t:'Churrasco, dia 25 à noite',h:'Se você vai ao churrasco',it:[[I.fogo,'Pix de R$ 30 por pessoa'],[I.prato,'A própria bebida']],m:VALOR_CHURRASCO,per:'por pessoa'},
+ {t:'Tudo',h:'Se você vai a tudo',it:[[I.prato,'Os pratos e a bebida da família'],[I.choc,'Uma barra de chocolate por pessoa'],[I.pres,'Um presente de até R$ 50 por pessoa'],[I.maio,'Roupa de banho']],m:VALOR_CHOCOLATE+VALOR_CHURRASCO,per:'por pessoa, R$ 5 + R$ 30',all:1}
+];
+$('bal').innerHTML=BAL.map(b=>`<article class="card${b.all?' all':''}"><p class="tag">${b.h}</p><h3>${b.t}</h3><ul>${b.it.map(([i,t])=>`<li>${i}<span>${t}</span></li>`).join('')}</ul><div><div class="money">${b.m?brl(b.m):'R$ 0'}</div><div class="per">${b.per}</div></div></article>`).join('');
+
+/* ===== roupa ===== */
+const P24=[['Verde oliva','#5B6532'],['Verde pinheiro','#1F4D36'],['Ouro velho','#B8954A'],['Amarelo','#EFCF5A'],['Champanhe','#E6D3A3'],['Marfim','#F4EFE3']];
+$('sw24').innerHTML=P24.map(([n,h])=>`<button class="sw" type="button" data-h="${h}" aria-label="${n}, ${h}, copiar"><i style="background:${h}"></i><b>${n}</b><small>${h}</small></button>`).join('');
+document.querySelectorAll('.sw').forEach(b=>b.addEventListener('click',async()=>{const sm=b.querySelector('small'),h=b.dataset.h;try{await navigator.clipboard.writeText(h);sm.textContent='copiado'}catch(e){}setTimeout(()=>{sm.textContent=h},1400)}));
+$('kit').innerHTML=[[I.maio,'Roupa de banho'],[I.toalha,'Toalha'],[I.sol,'Protetor solar'],[I.chinelo,'Chinelo'],[I.roupa,'Roupa leve']].map(([i,t])=>`<span>${i}${t}</span>`).join('');
+$('poolArt').innerHTML=`<svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6cc3cf"/><stop offset="1" stop-color="#2f8a9b"/></linearGradient></defs>
+<circle cx="510" cy="52" r="30" fill="#efcf5a"/><g stroke="#efcf5a" stroke-width="4" stroke-linecap="round">${Array.from({length:8},(_,k)=>{const a=k*Math.PI/4;return `<line x1="${(510+Math.cos(a)*40).toFixed(0)}" y1="${(52+Math.sin(a)*40).toFixed(0)}" x2="${(510+Math.cos(a)*52).toFixed(0)}" y2="${(52+Math.sin(a)*52).toFixed(0)}"/>`}).join('')}</g>
+<rect x="0" y="96" width="600" height="74" fill="url(#w)"/>
+<path d="M0 100Q25 92 50 100T100 100T150 100T200 100T250 100T300 100T350 100T400 100T450 100T500 100T550 100T600 100V112H0Z" fill="#9fdbe2"/>
+<g stroke="#e8f7f9" stroke-width="2.5" fill="none" opacity=".7"><path d="M60 134q15-7 30 0t30 0"/><path d="M380 148q15-7 30 0t30 0"/><path d="M230 156q15-7 30 0"/></g>
+<g transform="translate(190 118)"><ellipse rx="44" ry="15" fill="#1f4d36" opacity=".25" cy="8"/><ellipse rx="42" ry="16" fill="#efcf5a"/><ellipse rx="18" ry="7" fill="#2f8a9b"/><path d="M-30-10L-22 12M30-10L22 12M0-16V16" stroke="#fff" stroke-width="6"/></g>
+<g transform="translate(330 76)"><path d="M0 0L12-30L24 0Z" fill="#b8954a"/><rect x="10" y="-2" width="4" height="22" fill="#7d5f1f"/></g>
+<path d="M300 44Q340 22 380 44Z" fill="#1f4d36"/><path d="M300 44Q320 36 340 44Q360 36 380 44" fill="none" stroke="#f4efe3" stroke-width="2"/><line x1="340" y1="40" x2="340" y2="96" stroke="#7d5f1f" stroke-width="3"/>
+</svg>`;
+
+/* ===== confirmação ===== */
+const COLS='id,nome,adultos,criancas,d24,d25_almoco,d25_churrasco,churrasco_pessoas,salgado,doce,bebida,obs,criado_em';
+const LS='natal26:minhas';
+const live=!!(CFG.url&&CFG.key);
+const st={rows:[],mine:{},editing:null};
+try{st.mine=JSON.parse(localStorage.getItem(LS)||'{}')||{}}catch(e){}
+const saveMine=()=>{try{localStorage.setItem(LS,JSON.stringify(st.mine))}catch(e){}};
+async function api(path,body){
+  const r=await fetch(CFG.url.replace(/\/$/,'')+'/rest/v1/'+path,{method:body?'POST':'GET',headers:{apikey:CFG.key,Authorization:'Bearer '+CFG.key,'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});
+  if(!r.ok)throw new Error('http '+r.status);
+  const t=await r.text();return t?JSON.parse(t):null;
+}
+const EX=[
+ {id:'ex1',nome:'Família Exemplo',adultos:2,criancas:1,d24:true,d25_almoco:true,d25_churrasco:true,churrasco_pessoas:3,salgado:'Salpicão',doce:'Pavê de chocolate',bebida:'Espumante e guaraná',obs:''},
+ {id:'ex2',nome:'Tia Exemplo',adultos:1,criancas:0,d24:true,d25_almoco:false,d25_churrasco:false,churrasco_pessoas:0,salgado:'Arroz à grega',doce:'Rabanada',bebida:'Vinho',obs:'Sem lactose'},
+ {id:'ex3',nome:'Primos Exemplo',adultos:3,criancas:2,d24:false,d25_almoco:true,d25_churrasco:true,churrasco_pessoas:5,salgado:'Farofa',doce:'Mousse de maracujá',bebida:'Cerveja e suco',obs:''}
+];
+function calc(r){
+  const n=num(r.adultos)+num(r.criancas),cp=r.d25_churrasco?num(r.churrasco_pessoas):0;
+  const ch=r.d24?n:0,pr=(r.d25_almoco||r.d25_churrasco)?n:0;
+  return {n,cp,ch,pr,din:ch*VALOR_CHOCOLATE+cp*VALOR_CHURRASCO};
+}
+function readForm(){return {nome:$('nome').value.trim(),adultos:num($('adultos').value),criancas:num($('criancas').value),d24:$('d24').checked,d25_almoco:$('d25a').checked,d25_churrasco:$('d25c').checked,churrasco_pessoas:$('d25c').checked?num($('cp').value):0,salgado:$('salgado').value.trim(),doce:$('doce').value.trim(),bebida:$('bebida').value.trim(),obs:$('obs').value.trim()}}
+function renderSum(){
+  const d=readForm(),c=calc(d);$('churrBox').hidden=!d.d25_churrasco;
+  const it=[`1 prato salgado, 1 prato doce e a bebida da família`];
+  if(c.ch)it.push(`${pl(c.ch,'barra','barras')} de chocolate e ${brl(c.ch*VALOR_CHOCOLATE)} para o amigo chocolate`);
+  if(c.pr)it.push(`${pl(c.pr,'presente','presentes')} de até R$ ${PRESENTE_MAX} para o amigo da onça`);
+  if(d.d25_almoco)it.push('Roupa de banho para a piscina');
+  if(c.cp)it.push(`Pix do churrasco: ${c.cp} × R$ ${VALOR_CHURRASCO} = ${brl(c.cp*VALOR_CHURRASCO)}`);
+  $('sum').innerHTML=`<h4>O que a sua família leva</h4><ul>${it.map(t=>`<li>${t}</li>`).join('')}</ul><div class="tot"><span>Total em dinheiro ou Pix</span><b>${brl(c.din)}</b></div><p class="note" style="color:var(--suave);margin-top:4px">A conta considera todos da família em cada brincadeira.</p>`;
+}
+['nome','adultos','criancas','d24','d25a','d25c','cp'].forEach(id=>$(id).addEventListener('input',renderSum));
+function fill(r){
+  $('nome').value=r?.nome||'';$('adultos').value=r?num(r.adultos):2;$('criancas').value=r?num(r.criancas):0;
+  $('d24').checked=r?!!r.d24:true;$('d25a').checked=r?!!r.d25_almoco:true;$('d25c').checked=r?!!r.d25_churrasco:false;$('cp').value=r&&r.d25_churrasco?num(r.churrasco_pessoas):num($('adultos').value)+num($('criancas').value);
+  ['salgado','doce','bebida','obs'].forEach(k=>$(k).value=r?.[k]||'');
+  $('fTitle').textContent=r?'Editar: '+(r.nome||''):'Confirmar minha família';
+  $('salvar').textContent=r?'Salvar alterações':'Confirmar';
+  $('novo').hidden=!r;renderSum();
+}
+function render(){
+  const L=live?st.rows:EX;
+  let p24=0,pa=0,pc=0,pix=0,sal=[],doc=[];
+  L.forEach(r=>{const c=calc(r);if(r.d24)p24+=c.n;if(r.d25_almoco)pa+=c.n;pc+=c.cp;pix+=c.cp*VALOR_CHURRASCO;if(r.salgado)sal.push([r.salgado,r.nome]);if(r.doce)doc.push([r.doce,r.nome])});
+  $('tiles').innerHTML=[[L.length,L.length===1?'família confirmada':'famílias confirmadas'],[p24,'na ceia, dia 24'],[pa,'no almoço, dia 25'],[pc,'no churrasco, dia 25'],[brl(pix),'de Pix do churrasco']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+  const li=a=>a.length?a.map(([d,n])=>`<li>${esc(d)} <small>${esc(n)}</small></li>`).join(''):'<li><small>Nenhum ainda</small></li>';
+  $('mSal').innerHTML=li(sal);$('mDoc').innerHTML=li(doc);
+  if(!L.length){$('fams').innerHTML='<div class="empty">Nenhuma família confirmou ainda. Seja a primeira!</div>';return}
+  $('fams').innerHTML=L.map(r=>{const c=calc(r),a=num(r.adultos),k=num(r.criancas),mine=live&&st.mine[r.id];
+    return `<article class="card fam${live?'':' ex'}"><h4>${esc(r.nome)}${mine?' <span class="chip">você</span>':''}</h4><p class="who">${pl(a,'adulto','adultos')}${k?', '+pl(k,'criança','crianças'):''}</p>
+    <p style="margin-top:8px">${r.d24?'<span class="chip">Ceia 24</span>':''}${r.d25_almoco?'<span class="chip">Almoço 25</span>':''}${r.d25_churrasco?`<span class="chip">Churrasco: ${c.cp}</span>`:''}</p>
+    <dl><dt>Salgado</dt><dd>${esc(r.salgado)||'–'}</dd><dt>Doce</dt><dd>${esc(r.doce)||'–'}</dd><dt>Bebida</dt><dd>${esc(r.bebida)||'–'}</dd>${r.obs?`<dt>Obs.</dt><dd>${esc(r.obs)}</dd>`:''}</dl>
+    ${mine?`<div class="row" style="margin-top:12px"><button class="btn line small" type="button" data-ed="${esc(r.id)}">Editar</button><button class="btn line small" type="button" data-rm="${esc(r.id)}">Remover</button></div>`:''}</article>`}).join('');
+}
+async function load(){
+  if(!live)return;
+  try{st.rows=await api('rsvps?select='+COLS+'&order=criado_em.asc')||[];$('loadMsg').textContent='';render()}
+  catch(e){$('loadMsg').textContent='Não foi possível atualizar a lista agora.'}
+}
+$('fams').addEventListener('click',async e=>{
+  const ed=e.target.closest('[data-ed]'),rm=e.target.closest('[data-rm]');
+  if(ed){const r=st.rows.find(x=>x.id===ed.dataset.ed);st.editing=r.id;fill(r);$('form').scrollIntoView({block:'start'});$('msg').textContent=''}
+  if(rm){if(rm.dataset.ok!=='1'){rm.dataset.ok='1';rm.textContent='Toque de novo para remover';return}
+    try{await api('rpc/remover_rsvp',{p_id:rm.dataset.rm,p_token:st.mine[rm.dataset.rm]});delete st.mine[rm.dataset.rm];saveMine();if(st.editing===rm.dataset.rm){st.editing=null;fill(null)}load()}catch(err){$('msg').textContent='Não foi possível remover agora.'}}
+});
+$('novo').addEventListener('click',()=>{st.editing=null;fill(null);$('msg').textContent=''});
+$('form').addEventListener('submit',async e=>{
+  e.preventDefault();const m=$('msg'),d=readForm();
+  if(!d.nome){m.textContent='Escreva o nome da família.';$('nome').focus();return}
+  if(!d.d24&&!d.d25_almoco&&!d.d25_churrasco){m.textContent='Marque pelo menos um dos momentos.';return}
+  if(!d.salgado||!d.doce){m.textContent='Cada família leva no mínimo um prato salgado e um doce.';return}
+  if(!live){m.textContent='Prévia: quando a lista estiver ligada, sua confirmação aparece aqui para todos.';return}
+  const low=x=>(x||'').trim().toLowerCase(),dup=st.rows.find(r=>r.id!==st.editing&&[r.salgado,r.doce].some(x=>x&&[low(d.salgado),low(d.doce)].includes(low(x))));
+  $('salvar').disabled=true;m.textContent='Salvando…';
+  try{const res=await api('rpc/salvar_rsvp',{p_id:st.editing,p_token:st.editing?st.mine[st.editing]:null,p:d});const o=Array.isArray(res)?res[0]:res;
+    if(o&&o.id){st.mine[o.id]=o.token;saveMine();st.editing=o.id}
+    m.textContent='Pronto, confirmado!'+(dup?` Atenção: ${dup.nome} também vai levar um prato parecido.`:'');fill(d);$('fTitle').textContent='Editar: '+d.nome;await load()}
+  catch(err){m.textContent='Não deu para salvar agora. Tente de novo em instantes.'}
+  $('salvar').disabled=false;
+});
+$('pixNote').textContent=PIX?'Chave Pix do churrasco e do amigo chocolate: '+PIX:'A chave Pix do churrasco e do amigo chocolate vai no grupo da família.';
+$('prev').hidden=live;
+const own=Object.keys(st.mine)[0];
+fill(null);render();
+if(live){load().then(()=>{const r=st.rows.find(x=>x.id===own);if(r){st.editing=r.id;fill(r)}});setInterval(()=>{if(!document.hidden)load()},20000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()})}
+}
+</script>
+</body>
+</html>
