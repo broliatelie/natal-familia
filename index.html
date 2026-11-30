@@ -87,6 +87,13 @@ a{color:inherit}
 .nav div{display:flex;gap:2px;overflow-x:auto;padding:8px max(5vw,16px);scrollbar-width:none;max-width:1240px;margin:0 auto}
 .nav a{flex:none;color:var(--ouro2);text-decoration:none;font-size:15px;padding:8px 14px;border-radius:999px;white-space:nowrap}
 .nav a:hover{background:rgba(217,191,127,.12)}
+.nav a.on{background:var(--ouro);color:#1b1a10;font-weight:500}
+.medal .ano{font:600 clamp(26px,3.4vw,36px) "Cormorant Garamond",serif;letter-spacing:.12em;color:var(--ouro2);margin-top:2px}
+.down{display:flex;flex-direction:column;align-items:center;gap:6px;margin:18px auto 0;width:max-content;color:var(--ouro2);text-decoration:none;font-size:15px}
+.down .arrow{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1.5px solid var(--ouro);animation:bob 1.8s ease-in-out infinite}
+.down svg{width:26px;height:26px}
+.down:hover .arrow{background:rgba(217,191,127,.12)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
 /* programação */
 .sched{list-style:none;margin:18px 0 0;padding:0}
 .sched li{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:14px;padding:13px 0;border-top:1px solid rgba(217,191,127,.25)}
@@ -175,7 +182,7 @@ textarea{min-height:70px;resize:vertical}
 footer{text-align:center}
 footer .sig{font:italic 500 24px "Cormorant Garamond",serif;color:var(--ouro2)}
 @media(max-width:600px){.sws{grid-template-columns:repeat(3,minmax(0,1fr))}.stage{padding-top:28px}.medal{position:relative;left:auto;top:auto;transform:none;margin:-64px auto 0;width:calc(100% - 32px);padding-top:46px}.medal .flores{width:110%}}
-@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){.track,.down .arrow{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -186,14 +193,14 @@ footer .sig{font:italic 500 24px "Cormorant Garamond",serif;color:var(--ouro2)}
     <div class="medal">
       <div class="flores" id="flores"></div>
       <h1>Feliz Natal</h1>
-      <p>Você e sua família estão convidados</p>
+      <p class="ano">2026</p>
     </div>
   </div>
-  <p class="note photonote" id="photoNote">Fotos ilustrativas: as da família entram no lugar.</p>
+  <a class="down" href="#programacao" aria-label="Descer para ver o convite"><span class="arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Role para baixo</span></a>
   <div class="band" style="padding-top:28px;padding-bottom:0">
     <div class="in info">
       <div class="dates">
-        <div class="dt"><b>24/12</b><span>Quinta, ceia às 20h</span><small>Traje verde e dourado. Virada com amigo chocolate.</small></div>
+        <div class="dt"><b>24/12</b><span>Quinta, ceia às 20h</span><small>Amigo chocolate às 22h e virada de Natal.</small></div>
         <div class="dt"><b>25/12</b><span>Sexta, almoço às 12h</span><small>No salão, com piscina. Amigo da onça à tarde e churrasco à noite.</small></div>
       </div>
       <div class="where">
@@ -203,21 +210,16 @@ footer .sig{font:italic 500 24px "Cormorant Garamond",serif;color:var(--ouro2)}
           <div class="count"><b id="dias">–</b><span id="diasTx">dias para a ceia</span></div>
         </div>
       </div>
-      <div class="rule row" style="justify-content:space-between">
-        <p>Toda família leva no mínimo <strong>um prato doce, um prato salgado</strong> e a própria bebida.</p>
-        <a class="btn" href="#confirmar">Confirmar presença</a>
-      </div>
     </div>
   </div>
 </header>
 
 <nav class="nav" aria-label="Seções"><div>
-  <a href="#programacao">Programação</a><a href="#levar">O que levar</a><a href="#roupa">Roupa</a><a href="#brincadeiras">Brincadeiras</a><a href="#confirmar">Confirmação e pratos</a>
+  <a href="#programacao">Programação</a><a href="#levar">O que levar</a><a href="#roupa">Cores</a><a href="#brincadeiras">Brincadeiras</a><a href="#confirmar">Confirmação e pratos</a>
 </div></nav>
 
 <section class="band pine" id="programacao"><div class="in">
   <h2>Como vão ser os dois dias</h2>
-  <p class="lead">A ceia às 20h e o almoço às 12h estão confirmados; os outros horários são uma previsão.</p>
   <div class="two">
     <article class="card"><p class="tag">Quinta, 24 de dezembro</p><h3>Ceia de Natal</h3><ol class="sched" id="s24"></ol></article>
     <article class="card"><p class="tag">Sexta, 25 de dezembro, no salão</p><h3>Almoço, piscina e churrasco</h3><ol class="sched" id="s25"></ol></article>
@@ -227,22 +229,16 @@ footer .sig{font:italic 500 24px "Cormorant Garamond",serif;color:var(--ouro2)}
 <section class="band" id="levar"><div class="in">
   <h2>O que cada um leva</h2>
   <p class="lead">Para ninguém se assustar: veja o que levar de acordo com o que você vai. No formulário a conta da sua família aparece pronta.</p>
-  <div class="common">
-    <svg viewBox="0 0 54 54" aria-hidden="true"><ellipse cx="27" cy="40" rx="24" ry="6" fill="#b8954a"/><path d="M6 38C6 24 15 16 27 16S48 24 48 38Z" fill="#d9bf7f"/><circle cx="27" cy="13" r="4" fill="#d9bf7f"/></svg>
-    <p><b>Toda família, em qualquer dia:</b> no mínimo um prato doce, um prato salgado e a própria bebida.</p>
-  </div>
-  <div class="bal" id="bal"></div>
+  <div class="bal" id="bal" style="margin-top:28px"></div>
 </div></section>
 
 <section class="band sand" id="roupa"><div class="in">
-  <h2>O que vestir</h2>
-  <p class="lead">No dia 24 todo mundo nos tons do Natal deste ano. No dia 25 não tem paleta: é dia de piscina.</p>
+  <h2>Sugestão de cor</h2>
+  <p class="lead">Na ceia, estaremos na paleta do verde, do amarelinho e do dourado. No dia 25 é dia de piscina.</p>
   <div class="two">
     <article class="card"><p class="tag">Quinta, 24 de dezembro</p><h3>Ceia: verde, dourado e amarelo</h3>
-      <p style="color:var(--suave);margin-top:6px">Elegante e chique. Pode ser a roupa inteira na paleta ou só um detalhe: gravata, vestido, sapato, brinco ou cinto. Toque numa cor para copiar o código.</p>
+      <p style="color:var(--suave);margin-top:6px">Elegante e chique. Pode ser a roupa inteira na paleta ou só um detalhe: gravata, vestido, sapato, brinco ou cinto.</p>
       <div class="sws" id="sw24"></div>
-      <p class="vo"><i></i>O amarelo entrou na paleta por causa da vó, que vai de amarelo.</p>
-      <ul class="tips"><li>Dourado em tom envelhecido, não brilhante.</li><li>Branco, marfim e bege servem de base.</li><li>Evite vermelho forte, para as fotos ficarem na paleta.</li></ul>
     </article>
     <article class="card pool"><div class="art" id="poolArt"></div>
       <div class="tx"><p class="tag">Sexta, 25 de dezembro</p><h3>Dia de piscina</h3>
@@ -258,13 +254,13 @@ footer .sig{font:italic 500 24px "Cormorant Garamond",serif;color:var(--ouro2)}
   <div class="two">
     <article class="card game">
       <svg viewBox="0 0 96 96" aria-hidden="true"><rect x="16" y="20" width="64" height="62" rx="5" fill="#5a3a22"/><g fill="#6e4a2d"><rect x="22" y="26" width="24" height="16" rx="2"/><rect x="50" y="26" width="24" height="16" rx="2"/><rect x="22" y="46" width="24" height="16" rx="2"/><rect x="50" y="46" width="24" height="16" rx="2"/></g><path d="M10 56H86V86H10Z" fill="#b8954a"/><path d="M10 56H86V62H10Z" fill="#d9bf7f"/><text x="48" y="79" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="17" font-weight="600" fill="#1b2414">R$ 5</text></svg>
-      <div><p class="tag">Virada do dia 24 para o 25</p><h3>Amigo chocolate</h3>
+      <div><p class="tag">Quinta, 24, às 22h</p><h3>Amigo chocolate</h3>
         <ol><li>Cada pessoa leva uma barra de chocolate.</li><li>Cada pessoa também participa com R$ 5, em Pix ou dinheiro.</li><li>No final, quem ficar por último leva todo o dinheiro arrecadado.</li></ol></div>
     </article>
     <article class="card game">
       <svg viewBox="0 0 96 96" aria-hidden="true"><rect x="14" y="40" width="68" height="46" rx="4" fill="#3d4a26"/><rect x="10" y="30" width="76" height="14" rx="3" fill="#1f4d36"/><rect x="43" y="30" width="10" height="56" fill="#b8954a"/><path d="M48 30C38 14 22 20 32 30ZM48 30C58 14 74 20 64 30Z" fill="#d9bf7f"/><path d="M70 12l3 6 6 1-4.5 4.3 1 6.2-5.5-3-5.5 3 1-6.2L61 19l6-1Z" fill="#d9bf7f"/></svg>
-      <div><p class="tag">Sexta, 25, à tarde</p><h3>Amigo da onça</h3>
-        <ol><li>Todo mundo participa, cada pessoa com um presente de até R$ 50.</li><li>De preferência unissex, já que você não sabe quem vai pegar. Mas coisa de menina ou de menino também vale: como dá para roubar, todo mundo vai querer.</li><li>Não tem sorteio antes: a ordem é sorteada na hora.</li><li>Vale pegar o presente do outro, e o último a tirar pode roubar o presente que quiser.</li></ol></div>
+      <div><p class="tag">Sexta, 25, às 14h</p><h3>Amigo da onça</h3>
+        <ol><li>Cada pessoa leva um presente de até R$ 50.</li><li>De preferência, algo que você gostaria de ganhar.</li><li>Não tem sorteio antes: a ordem é sorteada na hora.</li><li>Vale pegar o presente do outro, e o último a tirar pode roubar o presente que quiser.</li></ol></div>
     </article>
   </div>
 </div></section>
@@ -340,7 +336,6 @@ function fakePhoto(i){
 }
 const NOMES=['Vó e vô','Tios','Primos','Os pequenos','Família 1','Família 2','Família 3','Família 4'];
 const lista=FOTOS.length?FOTOS:NOMES.map((n,i)=>({src:fakePhoto(i),legenda:n}));
-if(FOTOS.length)$('photoNote').hidden=true;
 const frames=lista.map(f=>`<figure class="pf" style="margin:0 20px 0 0"><div class="im"><img src="${esc(f.src)}" alt="" loading="lazy"></div><p>${esc(f.legenda)}</p></figure>`).join('');
 $('track').innerHTML=frames+frames;
 
@@ -364,8 +359,8 @@ $('track').innerHTML=frames+frames;
   if(d>1)$('dias').textContent=d;else if(d===1){$('dias').textContent='1';$('diasTx').textContent='dia para a ceia'}else{$('dias').textContent='';$('diasTx').textContent='Feliz Natal!'}})();
 
 /* ===== programação ===== */
-const S24=[['20h','Chegada e ceia','Mesa posta com os pratos de cada família'],['22h','Foto oficial da família','Todo mundo na paleta, em frente à árvore'],['0h','Virada de Natal','Brinde, abraços e amigo chocolate']];
-const S25=[['12h','Almoço no salão','Com o que sobrou da ceia, que vai ser muito'],['14h','Piscina','Tarde livre, de roupa de banho'],['16h','Amigo da onça','Presentes de até R$ 50, roubo liberado'],['19h','Churrasco','R$ 30 por pessoa, no Pix']];
+const S24=[['20h','Chegada e ceia','Mesa posta com os pratos de cada família'],['22h','Amigo chocolate','Uma barra de chocolate e R$ 5 por pessoa'],['0h','Virada de Natal','Brinde e abraços']];
+const S25=[['12h','Almoço no salão','Com o que sobrou da ceia, que vai ser muito'],['14h','Amigo da onça','Presentes de até R$ 50, roubo liberado'],['16h','Piscina','Tarde livre, de roupa de banho'],['19h','Churrasco','R$ 30 por pessoa, no Pix']];
 const sc=a=>a.map(([t,b,s])=>`<li><time>${t}</time><div><b>${b}</b><span>${s}</span></div></li>`).join('');
 $('s24').innerHTML=sc(S24);$('s25').innerHTML=sc(S25);
 
@@ -386,16 +381,20 @@ const I={
 /* ===== balancete ===== */
 const BAL=[
  {t:'Ceia, dia 24',h:'Se você vai à ceia',it:[[I.prato,'Os pratos e a bebida da família'],[I.choc,'Uma barra de chocolate por pessoa'],[I.din,'R$ 5 por pessoa para o amigo chocolate']],m:VALOR_CHOCOLATE,per:'por pessoa'},
- {t:'Almoço, dia 25',h:'Se você vai ao almoço',it:[[I.pres,'Um presente de até R$ 50 por pessoa'],[I.maio,'Roupa de banho e roupa leve'],[I.prato,'A comida é o que sobrou da ceia']],m:0,per:'sem custo extra'},
- {t:'Churrasco, dia 25 à noite',h:'Se você vai ao churrasco',it:[[I.fogo,'Pix de R$ 30 por pessoa'],[I.prato,'A própria bebida']],m:VALOR_CHURRASCO,per:'por pessoa'},
+ {t:'Almoço, dia 25',h:'Se você vai ao almoço',it:[[I.pres,'Um presente de até R$ 50 por pessoa'],[I.maio,'Roupa de banho e roupa leve']],m:0,per:'sem custo extra'},
+ {t:'Churrasco, dia 25 à noite',h:'Se você vai ao churrasco',it:[[I.fogo,'Pix de R$ 30 por pessoa, com bebida inclusa']],m:VALOR_CHURRASCO,per:'por pessoa'},
  {t:'Tudo',h:'Se você vai a tudo',it:[[I.prato,'Os pratos e a bebida da família'],[I.choc,'Uma barra de chocolate por pessoa'],[I.pres,'Um presente de até R$ 50 por pessoa'],[I.maio,'Roupa de banho']],m:VALOR_CHOCOLATE+VALOR_CHURRASCO,per:'por pessoa, R$ 5 + R$ 30',all:1}
 ];
 $('bal').innerHTML=BAL.map(b=>`<article class="card${b.all?' all':''}"><p class="tag">${b.h}</p><h3>${b.t}</h3><ul>${b.it.map(([i,t])=>`<li>${i}<span>${t}</span></li>`).join('')}</ul><div><div class="money">${b.m?brl(b.m):'R$ 0'}</div><div class="per">${b.per}</div></div></article>`).join('');
 
 /* ===== roupa ===== */
 const P24=[['Verde oliva','#5B6532'],['Verde pinheiro','#1F4D36'],['Ouro velho','#B8954A'],['Amarelo','#EFCF5A'],['Champanhe','#E6D3A3'],['Marfim','#F4EFE3']];
-$('sw24').innerHTML=P24.map(([n,h])=>`<button class="sw" type="button" data-h="${h}" aria-label="${n}, ${h}, copiar"><i style="background:${h}"></i><b>${n}</b><small>${h}</small></button>`).join('');
-document.querySelectorAll('.sw').forEach(b=>b.addEventListener('click',async()=>{const sm=b.querySelector('small'),h=b.dataset.h;try{await navigator.clipboard.writeText(h);sm.textContent='copiado'}catch(e){}setTimeout(()=>{sm.textContent=h},1400)}));
+$('sw24').innerHTML=P24.map(([n,h])=>`<div class="sw"><i style="background:${h}"></i><b>${n}</b></div>`).join('');
+/* menu: destaca a seção visível */
+{const links=[...document.querySelectorAll('.nav a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+ const mark=id=>links.forEach(a=>{const on=a.getAttribute('href')==='#'+id;a.classList.toggle('on',on);if(on){a.setAttribute('aria-current','true');const p=a.parentElement;p.scrollTo({left:a.offsetLeft-p.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}else a.removeAttribute('aria-current')});
+ const spy=()=>{const y=window.innerHeight*.35;let cur=null;secs.forEach(s=>{if(s&&s.getBoundingClientRect().top<=y)cur=s.id});if(cur!==spy.last){spy.last=cur;mark(cur)}};
+ window.addEventListener('scroll',spy,{passive:true});window.addEventListener('resize',spy);spy();}
 $('kit').innerHTML=[[I.maio,'Roupa de banho'],[I.toalha,'Toalha'],[I.sol,'Protetor solar'],[I.chinelo,'Chinelo'],[I.roupa,'Roupa leve']].map(([i,t])=>`<span>${i}${t}</span>`).join('');
 $('poolArt').innerHTML=`<svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
 <defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6cc3cf"/><stop offset="1" stop-color="#2f8a9b"/></linearGradient></defs>
