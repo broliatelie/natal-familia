@@ -148,9 +148,10 @@ textarea{min-height:70px;resize:vertical}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .ev{display:grid;gap:8px}
 .ev label{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;font-weight:400;border:1px solid #ddd2b6;border-radius:12px;padding:10px 12px;background:#fff;cursor:pointer}
-.ev input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--pinho)}
+.ev input[type=checkbox]{width:20px;height:20px;margin:2px 0 0;accent-color:var(--pinho)}
 .ev small{display:block;color:var(--suave);font-size:14px}
-.churr{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:10px;align-items:center;margin:2px 0 0 32px}
+.churr{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:12px;align-items:center;margin:4px 0 0;border:1.5px solid var(--ouro);border-radius:12px;padding:12px 14px;background:#fffbea}
+#cp{height:58px;font:600 28px Jost,sans-serif;text-align:center;color:var(--tinta);background:#fff;border:1.5px solid #b8954a;border-radius:12px;padding:6px 8px}
 .sum{margin-top:18px;background:var(--marfim2);border-radius:14px;padding:14px 16px}
 .sum h4{font-size:22px}
 .sum ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px;font-size:15px}
@@ -442,7 +443,7 @@ function render(){
   const L=live?st.rows:EX;
   let p24=0,pa=0,pc=0,pix=0,sal=[],doc=[];
   L.forEach(r=>{const c=calc(r);if(r.d24)p24+=c.n;if(r.d25_almoco)pa+=c.n;pc+=c.cp;pix+=c.cp*VALOR_CHURRASCO;if(r.salgado)sal.push([r.salgado,r.nome]);if(r.doce)doc.push([r.doce,r.nome])});
-  $('tiles').innerHTML=[[L.length,L.length===1?'família confirmada':'famílias confirmadas'],[p24,'na ceia, dia 24'],[pa,'no almoço, dia 25'],[pc,'no churrasco, dia 25'],[brl(pix),'de Pix do churrasco']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+  $('tiles').innerHTML=[[L.length,L.length===1?'família confirmada':'famílias confirmadas'],[p24,'na ceia, dia 24'],[pa,'no almoço, dia 25'],[pc,'no churrasco, dia 25']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
   const li=a=>a.length?a.map(([d,n])=>`<li>${esc(d)} <small>${esc(n)}</small></li>`).join(''):'<li><small>Nenhum ainda</small></li>';
   $('mSal').innerHTML=li(sal);$('mDoc').innerHTML=li(doc);
   if(!L.length){$('fams').innerHTML='<div class="empty">Nenhuma família confirmou ainda. Seja a primeira!</div>';return}
