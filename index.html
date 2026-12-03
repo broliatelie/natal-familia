@@ -13,11 +13,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE ocasião, elegante e acolhedora: convite de família impresso em cartão verde com folha de ouro
-   IDEA o convite com encartes: fotos da família, programação, o que levar, roupa, brincadeiras, confirmação
-   PICTURE carrossel contínuo de fotos da família com um medalhão floral "Feliz Natal" à frente
+   IDEA o convite com encartes: programação, o que levar, roupa, brincadeiras, confirmação
+   PICTURE medalhão floral "Feliz Natal 2026" sobre fundo verde com textura de brilhos dourados
    COLOUR verde oliva escuro, marfim, verde pinheiro, ouro velho como destaque; amarelo só na paleta do dia 24
    TYPE Pinyon Script para "Feliz Natal", Cormorant Garamond nos títulos, Jost no texto
-   LAYOUT carrossel em toda a largura, medalhão no centro; abaixo, datas e endereço em duas colunas; no celular, tudo empilhado */
+   LAYOUT medalhão no centro; abaixo, datas e endereço em duas colunas; no celular, tudo empilhado */
 :root{color-scheme:light;--noite:#1b2414;--oliva:#3d4a26;--oliva2:#5b6532;--pinho:#1f4d36;--ouro:#b8954a;--ouro2:#d9bf7f;--ourotx:#7d5f1f;--marfim:#f4efe3;--marfim2:#ebe3d0;--tinta:#1f2618;--suave:#565d4a;--linha:#d6cbb0;--agua:#3f9fb0}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
@@ -52,23 +52,22 @@ a{color:inherit}
 :focus-visible{outline:2px solid var(--ouro);outline-offset:2px}
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 /* hero */
-.hero{background:radial-gradient(130% 80% at 50% 30%,#2a3820 0%,var(--noite) 70%);color:var(--marfim);padding-top:env(safe-area-inset-top,0px)}
-.stage{position:relative;padding-block:clamp(48px,7vw,84px) clamp(28px,4vw,48px);overflow:hidden}
-.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.track{display:flex;width:max-content;animation:mq 70s linear infinite}
-@keyframes mq{to{transform:translateX(-50%)}}
-.pf{flex:none;width:clamp(170px,19vw,240px);margin-right:20px;background:#fffdf7;padding:9px 9px 12px;border-radius:5px;box-shadow:0 14px 26px -16px #000;color:var(--tinta)}
-.pf:nth-child(odd){transform:rotate(-2deg)}
-.pf:nth-child(even){transform:rotate(1.8deg) translateY(14px)}
-.pf .im{aspect-ratio:4/5;border-radius:3px;overflow:hidden;background:#d7cba9}
-.pf img{width:100%;height:100%;object-fit:cover;display:block}
-.pf p{font:italic 500 18px "Cormorant Garamond",serif;text-align:center;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.medal{position:absolute;left:50%;top:50%;transform:translate(-50%,-46%);width:min(540px,88vw);text-align:center;background:var(--noite);border:1px solid var(--ouro);outline:1px solid rgba(217,191,127,.45);outline-offset:6px;border-radius:30px;padding:clamp(34px,5vw,52px) 20px clamp(18px,2.4vw,26px);box-shadow:0 30px 60px -20px #000}
+.hero{background:radial-gradient(55% 45% at 50% 42%,rgba(217,191,127,.15),transparent 72%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Cg fill='%23d9bf7f'%3E%3Cpath d='M22 14l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' opacity='.34'/%3E%3Cpath d='M104 76l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5z' opacity='.26'/%3E%3Cpath d='M60 122l1 3 3 1-3 1-1 3-1-3-3-1 3-1z' opacity='.3'/%3E%3Ccircle cx='66' cy='34' r='1.4' opacity='.4'/%3E%3Ccircle cx='128' cy='126' r='1.6' opacity='.32'/%3E%3Ccircle cx='36' cy='98' r='1.2' opacity='.3'/%3E%3Ccircle cx='136' cy='22' r='1' opacity='.35'/%3E%3C/g%3E%3C/svg%3E"),repeating-linear-gradient(135deg,rgba(255,255,255,.018) 0 2px,transparent 2px 7px),radial-gradient(130% 80% at 50% 30%,#2a3820 0%,var(--noite) 70%);color:var(--marfim);padding-top:env(safe-area-inset-top,0px)}
+.stage{position:relative;padding-block:clamp(110px,13vw,150px) 8px}
+.medal{position:relative;margin:0 auto;width:min(540px,88vw);text-align:center;background:var(--noite);border:1px solid var(--ouro);outline:1px solid rgba(217,191,127,.45);outline-offset:6px;border-radius:30px;padding:clamp(34px,5vw,52px) 20px clamp(18px,2.4vw,26px);box-shadow:0 30px 60px -20px #000}
 .medal .flores{position:absolute;left:50%;top:0;width:min(600px,100%);transform:translate(-50%,-58%);pointer-events:none}
 .medal .flores svg{width:100%;height:auto;display:block}
 .medal h1{font-family:"Pinyon Script",cursive;font-weight:400;font-size:clamp(60px,9.5vw,112px);line-height:1;color:var(--ouro2);letter-spacing:0}
 .medal p{font:500 clamp(19px,2.4vw,24px) "Cormorant Garamond",serif;color:var(--marfim);margin-top:4px}
-.photonote{text-align:center;margin-top:22px}
+/* pix */
+.pix{display:flex;align-items:center;justify-content:space-between;gap:10px 14px;flex-wrap:wrap;border:1.5px dashed var(--ouro);border-radius:14px;padding:10px 12px 10px 16px;margin-top:14px;background:rgba(217,191,127,.12);text-align:left}
+.pix small{display:block;font-size:14px;opacity:.85}
+.pix b{display:block;font:600 24px/1.15 "Cormorant Garamond",serif;letter-spacing:.02em}
+.pixbtn{font:500 16px Jost,sans-serif;background:var(--ouro);color:#1b1a10;border:0;border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer}
+.pixbtn:hover{filter:brightness(1.08)}
+.pixbtn.ok{background:#3f7a4f;color:#fff}
+.pixmini{display:inline-block;margin-top:6px;font:500 14px Jost,sans-serif;background:transparent;color:var(--ouro2);border:1px solid var(--ouro);border-radius:999px;padding:5px 12px;cursor:pointer}
+.pixmini.ok{background:#3f7a4f;border-color:#3f7a4f;color:#fff}
 .info{display:grid;gap:22px;padding-bottom:clamp(40px,5vw,64px)}
 @media(min-width:860px){.info{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:stretch}}
 .dates{display:grid;gap:12px}
@@ -181,15 +180,14 @@ textarea{min-height:70px;resize:vertical}
 .preview{background:#fbf1c9;border:1px solid #ecd9a0;border-radius:12px;padding:10px 14px;font-size:15px;margin-top:16px}
 footer{text-align:center}
 footer .sig{font:italic 500 24px "Cormorant Garamond",serif;color:var(--ouro2)}
-@media(max-width:600px){.sws{grid-template-columns:repeat(3,minmax(0,1fr))}.stage{padding-top:28px}.medal{position:relative;left:auto;top:auto;transform:none;margin:-64px auto 0;width:calc(100% - 32px);padding-top:46px}.medal .flores{width:110%}}
-@media(prefers-reduced-motion:reduce){.track,.down .arrow{animation:none}html{scroll-behavior:auto}}
+@media(max-width:600px){.sws{grid-template-columns:repeat(3,minmax(0,1fr))}.stage{padding-top:92px}.medal{width:calc(100% - 48px);padding-top:46px}.medal .flores{width:110%}}
+@media(prefers-reduced-motion:reduce){.down .arrow{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <header class="hero">
   <div class="stage">
-    <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
     <div class="medal">
       <div class="flores" id="flores"></div>
       <h1>Feliz Natal</h1>
@@ -255,7 +253,7 @@ footer .sig{font:italic 500 24px "Cormorant Garamond",serif;color:var(--ouro2)}
     <article class="card game">
       <svg viewBox="0 0 96 96" aria-hidden="true"><rect x="16" y="20" width="64" height="62" rx="5" fill="#5a3a22"/><g fill="#6e4a2d"><rect x="22" y="26" width="24" height="16" rx="2"/><rect x="50" y="26" width="24" height="16" rx="2"/><rect x="22" y="46" width="24" height="16" rx="2"/><rect x="50" y="46" width="24" height="16" rx="2"/></g><path d="M10 56H86V86H10Z" fill="#b8954a"/><path d="M10 56H86V62H10Z" fill="#d9bf7f"/><text x="48" y="79" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="17" font-weight="600" fill="#1b2414">R$ 5</text></svg>
       <div><p class="tag">Quinta, 24, às 22h</p><h3>Amigo chocolate</h3>
-        <ol><li>Cada pessoa leva uma barra de chocolate.</li><li>Cada pessoa também participa com R$ 5, em Pix ou dinheiro.</li><li>No final, quem ficar por último leva todo o dinheiro arrecadado.</li></ol></div>
+        <ol><li>Cada pessoa leva uma barra de chocolate.</li><li>Cada pessoa também participa com R$ 5, em Pix ou dinheiro.</li><li>No final, quem ficar por último leva todo o dinheiro arrecadado.</li></ol><div class="pixslot" data-t="Pix do amigo chocolate: R$ 5 por pessoa"></div></div>
     </article>
     <article class="card game">
       <svg viewBox="0 0 96 96" aria-hidden="true"><rect x="14" y="40" width="68" height="46" rx="4" fill="#3d4a26"/><rect x="10" y="30" width="76" height="14" rx="3" fill="#1f4d36"/><rect x="43" y="30" width="10" height="56" fill="#b8954a"/><path d="M48 30C38 14 22 20 32 30ZM48 30C58 14 74 20 64 30Z" fill="#d9bf7f"/><path d="M70 12l3 6 6 1-4.5 4.3 1 6.2-5.5-3-5.5 3 1-6.2L61 19l6-1Z" fill="#d9bf7f"/></svg>
@@ -305,15 +303,14 @@ footer .sig{font:italic 500 24px "Cormorant Garamond",serif;color:var(--ouro2)}
 
 <footer class="band dark">
   <p class="sig">Com carinho, até o Natal.</p>
-  <p class="note" style="margin-top:8px" id="pixNote"></p>
+  <div id="pixNote" style="max-width:440px;margin:14px auto 0"></div>
 </footer>
 
 <script>
 {
 /* ===== CONFIGURAÇÃO ===== */
 const CFG={url:'https://serbzoeapgmmwimomxbx.supabase.co',key:'sb_publishable_t9nIBs--wPmw--iA8EZuVA_q1cC7tLB'};           // Supabase: URL do projeto e chave pública (anon)
-const PIX='';                         // chave Pix do churrasco e do amigo chocolate
-const FOTOS=[];                       // ex.: {src:'fotos/vo-e-vo.jpg', legenda:'Vó e vô'}
+const PIX='21976727398';              // chave Pix (celular) do churrasco e do amigo chocolate
 const VALOR_CHURRASCO=30,VALOR_CHOCOLATE=5,PRESENTE_MAX=50;
 
 const $=id=>document.getElementById(id);
@@ -322,22 +319,15 @@ const pl=(n,a,b)=>n+' '+(n===1?a:b);
 const brl=n=>'R$ '+n.toLocaleString('pt-BR');
 const num=v=>Math.max(0,Math.min(40,parseInt(v,10)||0));
 
-/* ===== carrossel de fotos ===== */
-function fakePhoto(i){
-  let s=i*977+13;const r=()=>(s=s*16807%2147483647)/2147483647;
-  const bgs=[['#c9a659','#5b6532'],['#e6d3a3','#1f4d36'],['#d9bf7f','#3d4a26'],['#efcf5a','#5b6532'],['#a3a86b','#1b2414'],['#e6d3a3','#7d5f1f']];
-  const [a,b]=bgs[i%bgs.length];let bo='';
-  for(let k=0;k<14;k++)bo+=`<circle cx="${(r()*400).toFixed(0)}" cy="${(r()*260).toFixed(0)}" r="${(8+r()*26).toFixed(0)}" fill="#fff6d8" opacity="${(.12+r()*.3).toFixed(2)}"/>`;
-  const n=2+Math.floor(r()*4),w=400/(n+1);let fig='';
-  for(let k=0;k<n;k++){const x=w*(k+1)+(r()-.5)*20,h=.55+r()*.45,top=500-300*h,hr=22+8*h;
-    fig+=`<circle cx="${x.toFixed(0)}" cy="${(top-hr*1.1).toFixed(0)}" r="${hr.toFixed(0)}" fill="#1b2414" opacity=".55"/><path d="M${(x-hr*1.6).toFixed(0)} 500V${(top+hr).toFixed(0)}Q${(x-hr*1.6).toFixed(0)} ${top.toFixed(0)} ${x.toFixed(0)} ${top.toFixed(0)}Q${(x+hr*1.6).toFixed(0)} ${top.toFixed(0)} ${(x+hr*1.6).toFixed(0)} ${(top+hr).toFixed(0)}V500Z" fill="#1b2414" opacity=".55"/>`}
-  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="500" fill="url(#g)"/>${bo}${fig}</svg>`;
-  return 'data:image/svg+xml,'+encodeURIComponent(svg);
-}
-const NOMES=['Vó e vô','Tios','Primos','Os pequenos','Família 1','Família 2','Família 3','Família 4'];
-const lista=FOTOS.length?FOTOS:NOMES.map((n,i)=>({src:fakePhoto(i),legenda:n}));
-const frames=lista.map(f=>`<figure class="pf" style="margin:0 20px 0 0"><div class="im"><img src="${esc(f.src)}" alt="" loading="lazy"></div><p>${esc(f.legenda)}</p></figure>`).join('');
-$('track').innerHTML=frames+frames;
+/* ===== pix: mostrar e copiar a chave ===== */
+const PIX_TX=PIX.replace(/^(\d{2})(\d{5})(\d{4})$/,'($1) $2-$3');
+const pixBox=t=>PIX?`<div class="pix"><div><small>${t||'Chave Pix (celular)'}</small><b>${PIX_TX}</b></div><button type="button" class="pixbtn" data-pix>Copiar chave Pix</button></div>`:'';
+const pixMini=()=>PIX?'<button type="button" class="pixmini" data-pix>Copiar chave Pix</button>':'';
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-pix]');if(!b)return;
+  let ok=false;try{await navigator.clipboard.writeText(PIX);ok=true}catch(_){const t=document.createElement('textarea');t.value=PIX;t.setAttribute('readonly','');t.style.cssText='position:fixed;top:0;opacity:0';document.body.appendChild(t);t.select();try{ok=document.execCommand('copy')}catch(__){}t.remove()}
+  if(!b.dataset.txt)b.dataset.txt=b.textContent;b.textContent=ok?'Copiado! É só colar no banco':'Chave: '+PIX;b.classList.add('ok');
+  clearTimeout(b._t);b._t=setTimeout(()=>{b.textContent=b.dataset.txt;b.classList.remove('ok')},3000)});
+document.querySelectorAll('.pixslot').forEach(el=>el.innerHTML=pixBox(el.dataset.t));
 
 /* ===== flores do medalhão ===== */
 (function(){
@@ -359,9 +349,9 @@ $('track').innerHTML=frames+frames;
   if(d>1)$('dias').textContent=d;else if(d===1){$('dias').textContent='1';$('diasTx').textContent='dia para a ceia'}else{$('dias').textContent='';$('diasTx').textContent='Feliz Natal!'}})();
 
 /* ===== programação ===== */
-const S24=[['20h','Chegada e ceia','Mesa posta com os pratos de cada família'],['22h','Amigo chocolate','Uma barra de chocolate e R$ 5 por pessoa'],['0h','Virada de Natal','Brinde e abraços']];
-const S25=[['12h','Almoço no salão','Com o que sobrou da ceia, que vai ser muito'],['14h','Amigo da onça','Presentes de até R$ 50, roubo liberado'],['16h','Piscina','Tarde livre, de roupa de banho'],['19h','Churrasco','R$ 30 por pessoa, no Pix']];
-const sc=a=>a.map(([t,b,s])=>`<li><time>${t}</time><div><b>${b}</b><span>${s}</span></div></li>`).join('');
+const S24=[['20h','Chegada e ceia','Mesa posta com os pratos de cada família'],['22h','Amigo chocolate','Uma barra de chocolate e R$ 5 por pessoa',1],['0h','Virada de Natal','Brinde e abraços']];
+const S25=[['12h','Almoço no salão','Com o que sobrou da ceia, que vai ser muito'],['14h','Amigo da onça','Presentes de até R$ 50, roubo liberado'],['16h','Piscina','Tarde livre, de roupa de banho'],['19h','Churrasco','R$ 30 por pessoa, no Pix',1]];
+const sc=a=>a.map(([t,b,s,px])=>`<li><time>${t}</time><div><b>${b}</b><span>${s}</span>${px?pixMini():''}</div></li>`).join('');
 $('s24').innerHTML=sc(S24);$('s25').innerHTML=sc(S25);
 
 /* ===== ícones ===== */
@@ -385,7 +375,7 @@ const BAL=[
  {t:'Churrasco, dia 25 à noite',h:'Se você vai ao churrasco',it:[[I.fogo,'Pix de R$ 30 por pessoa, com bebida inclusa']],m:VALOR_CHURRASCO,per:'por pessoa'},
  {t:'Tudo',h:'Se você vai a tudo',it:[[I.prato,'Os pratos e a bebida da família'],[I.choc,'Uma barra de chocolate por pessoa'],[I.pres,'Um presente de até R$ 50 por pessoa'],[I.maio,'Roupa de banho']],m:VALOR_CHOCOLATE+VALOR_CHURRASCO,per:'por pessoa, R$ 5 + R$ 30',all:1}
 ];
-$('bal').innerHTML=BAL.map(b=>`<article class="card${b.all?' all':''}"><p class="tag">${b.h}</p><h3>${b.t}</h3><ul>${b.it.map(([i,t])=>`<li>${i}<span>${t}</span></li>`).join('')}</ul><div><div class="money">${b.m?brl(b.m):'R$ 0'}</div><div class="per">${b.per}</div></div></article>`).join('');
+$('bal').innerHTML=BAL.map(b=>`<article class="card${b.all?' all':''}"><p class="tag">${b.h}</p><h3>${b.t}</h3><ul>${b.it.map(([i,t])=>`<li>${i}<span>${t}</span></li>`).join('')}</ul><div><div class="money">${b.m?brl(b.m):'R$ 0'}</div><div class="per">${b.per}</div></div>${b.m?pixBox():''}</article>`).join('');
 
 /* ===== roupa ===== */
 const P24=[['Verde oliva','#5B6532'],['Verde pinheiro','#1F4D36'],['Ouro velho','#B8954A'],['Amarelo','#EFCF5A'],['Champanhe','#E6D3A3'],['Marfim','#F4EFE3']];
@@ -437,7 +427,7 @@ function renderSum(){
   if(c.pr)it.push(`${pl(c.pr,'presente','presentes')} de até R$ ${PRESENTE_MAX} para o amigo da onça`);
   if(d.d25_almoco)it.push('Roupa de banho para a piscina');
   if(c.cp)it.push(`Pix do churrasco: ${c.cp} × R$ ${VALOR_CHURRASCO} = ${brl(c.cp*VALOR_CHURRASCO)}`);
-  $('sum').innerHTML=`<h4>O que a sua família leva</h4><ul>${it.map(t=>`<li>${t}</li>`).join('')}</ul><div class="tot"><span>Total em dinheiro ou Pix</span><b>${brl(c.din)}</b></div><p class="note" style="color:var(--suave);margin-top:4px">A conta considera todos da família em cada brincadeira.</p>`;
+  $('sum').innerHTML=`<h4>O que a sua família leva</h4><ul>${it.map(t=>`<li>${t}</li>`).join('')}</ul><div class="tot"><span>Total em dinheiro ou Pix</span><b>${brl(c.din)}</b></div>${c.din?pixBox():''}<p class="note" style="color:var(--suave);margin-top:4px">A conta considera todos da família em cada brincadeira.</p>`;
 }
 ['nome','adultos','criancas','d24','d25a','d25c','cp'].forEach(id=>$(id).addEventListener('input',renderSum));
 function fill(r){
@@ -488,7 +478,7 @@ $('form').addEventListener('submit',async e=>{
   catch(err){m.textContent='Não deu para salvar agora. Tente de novo em instantes.'}
   $('salvar').disabled=false;
 });
-$('pixNote').textContent=PIX?'Chave Pix do churrasco e do amigo chocolate: '+PIX:'A chave Pix do churrasco e do amigo chocolate vai no grupo da família.';
+$('pixNote').innerHTML=pixBox('Pix do churrasco e do amigo chocolate');
 $('prev').hidden=live;
 const own=Object.keys(st.mine)[0];
 fill(null);render();
