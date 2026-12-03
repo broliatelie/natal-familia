@@ -311,7 +311,7 @@ footer .sig{font:italic 500 24px "Cormorant Garamond",serif;color:var(--ouro2)}
 <script>
 {
 /* ===== CONFIGURAÇÃO ===== */
-const CFG={url:'',key:''};           // Supabase: URL do projeto e chave pública (anon)
+const CFG={url:'https://serbzoeapgmmwimomxbx.supabase.co',key:'sb_publishable_t9nIBs--wPmw--iA8EZuVA_q1cC7tLB'};           // Supabase: URL do projeto e chave pública (anon)
 const PIX='';                         // chave Pix do churrasco e do amigo chocolate
 const FOTOS=[];                       // ex.: {src:'fotos/vo-e-vo.jpg', legenda:'Vó e vô'}
 const VALOR_CHURRASCO=30,VALOR_CHOCOLATE=5,PRESENTE_MAX=50;
@@ -464,14 +464,14 @@ function render(){
 }
 async function load(){
   if(!live)return;
-  try{st.rows=await api('rsvps?select='+COLS+'&order=criado_em.asc')||[];$('loadMsg').textContent='';render()}
+  try{st.rows=await api('natal_rsvps?select='+COLS+'&order=criado_em.asc')||[];$('loadMsg').textContent='';render()}
   catch(e){$('loadMsg').textContent='Não foi possível atualizar a lista agora.'}
 }
 $('fams').addEventListener('click',async e=>{
   const ed=e.target.closest('[data-ed]'),rm=e.target.closest('[data-rm]');
   if(ed){const r=st.rows.find(x=>x.id===ed.dataset.ed);st.editing=r.id;fill(r);$('form').scrollIntoView({block:'start'});$('msg').textContent=''}
   if(rm){if(rm.dataset.ok!=='1'){rm.dataset.ok='1';rm.textContent='Toque de novo para remover';return}
-    try{await api('rpc/remover_rsvp',{p_id:rm.dataset.rm,p_token:st.mine[rm.dataset.rm]});delete st.mine[rm.dataset.rm];saveMine();if(st.editing===rm.dataset.rm){st.editing=null;fill(null)}load()}catch(err){$('msg').textContent='Não foi possível remover agora.'}}
+    try{await api('rpc/natal_remover',{p_id:rm.dataset.rm,p_token:st.mine[rm.dataset.rm]});delete st.mine[rm.dataset.rm];saveMine();if(st.editing===rm.dataset.rm){st.editing=null;fill(null)}load()}catch(err){$('msg').textContent='Não foi possível remover agora.'}}
 });
 $('novo').addEventListener('click',()=>{st.editing=null;fill(null);$('msg').textContent=''});
 $('form').addEventListener('submit',async e=>{
@@ -482,7 +482,7 @@ $('form').addEventListener('submit',async e=>{
   if(!live){m.textContent='Prévia: quando a lista estiver ligada, sua confirmação aparece aqui para todos.';return}
   const low=x=>(x||'').trim().toLowerCase(),dup=st.rows.find(r=>r.id!==st.editing&&[r.salgado,r.doce].some(x=>x&&[low(d.salgado),low(d.doce)].includes(low(x))));
   $('salvar').disabled=true;m.textContent='Salvando…';
-  try{const res=await api('rpc/salvar_rsvp',{p_id:st.editing,p_token:st.editing?st.mine[st.editing]:null,p:d});const o=Array.isArray(res)?res[0]:res;
+  try{const res=await api('rpc/natal_salvar',{p_id:st.editing,p_token:st.editing?st.mine[st.editing]:null,p:d});const o=Array.isArray(res)?res[0]:res;
     if(o&&o.id){st.mine[o.id]=o.token;saveMine();st.editing=o.id}
     m.textContent='Pronto, confirmado!'+(dup?` Atenção: ${dup.nome} também vai levar um prato parecido.`:'');fill(d);$('fTitle').textContent='Editar: '+d.nome;await load()}
   catch(err){m.textContent='Não deu para salvar agora. Tente de novo em instantes.'}
